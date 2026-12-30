@@ -59,6 +59,7 @@ how far each is from the target.
 | [Billions of agents](agent-scale.md) | What would identities, memory, orchestration and a network anyone can join take for billions of agents and robots? | Identities built (spec v1.8); memory, Task Charters, delegation and amortized signing are designs |
 | [Succinct validity proofs](succinct-proofs.md) | How do replay proofs become real succinct proofs, in two independent stacks, without giving up post-quantum security? | Plan; nothing built |
 | [Networking between machines](networking.md) | How do validators on separate machines talk, and how far does the current consensus scale? | Plan; two node fixes it found are built |
+| [A universal ledger of intelligence](universal-ledger.md) | Could claims carry a public record of discoveries, failures and lessons of safety that no one party controls? | Proposal; nothing built |
 
 ## Open problems we would like help with
 
