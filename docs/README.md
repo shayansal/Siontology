@@ -178,7 +178,7 @@ The normative state transition that both proof stacks implement.
 
 ### Research
 
-What it would take to go further: billions of payments a second, billions of agents, succinct proofs, networking between machines, reliable agents.
+What it would take to go further: billions of payments a second, billions of agents, succinct proofs, networking between machines, reliable agents, a public record of what was learned.
 
 - [Research](book/src/research/index.md)
   - [Billions of payments a second](book/src/research/billion-scale.md)
@@ -186,6 +186,7 @@ What it would take to go further: billions of payments a second, billions of age
   - [Succinct validity proofs](book/src/research/succinct-proofs.md)
   - [Networking between machines](book/src/research/networking.md)
   - [Reliable, self-improving agents](book/src/research/agents.md)
+  - [A universal ledger of intelligence](book/src/research/universal-ledger.md)
 
 ### Security
 

@@ -149,6 +149,7 @@
   - [Succinct validity proofs](research/succinct-proofs.md)
   - [Networking between machines](research/networking.md)
   - [Reliable, self-improving agents](research/agents.md)
+  - [A universal ledger of intelligence](research/universal-ledger.md)
 
 # Security
 
